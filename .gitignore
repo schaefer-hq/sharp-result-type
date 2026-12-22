@@ -1,0 +1,8 @@
+# schaefer-hq local ignores (38a562)
+node_modules/
+dist/
+*.tsbuildinfo
+coverage/
+*.log
+.turbo/
+.env.local
